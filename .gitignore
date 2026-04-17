@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+# Uploaded encrypted files
+uploads/
+
+# User databases (So you don't commit test user data to public github)
+data/files.json
+data/users.json
+
+# Optional: temporary test files we created
+test.txt
+test.txt.enc
+decrypted_test.txt
